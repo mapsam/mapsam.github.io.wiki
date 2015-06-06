@@ -42,3 +42,13 @@ Here are some cool efforts/websites related to OSM outreach and education
 * OSM Institutions: we map together, but why don't we work together? Getting OSM institutionalized 
 * A jekyll starter repo, but originally for talking about OSM stories [github.com/osmlab/basket](https://github.com/osmlab/basket)
 * A set of curriculum tools for teachers to start introducing OSM into the classroom - [TeachOSM](http://teachosm.org/en/)
+
+### Gov & OSM Panel
+
+Hearing some brief stories from those working in Government (federal, state, and local) about how they have used OSM in their jobs and how government views the open data initiative that OSM brings.
+
+* The data pendulum is swinging from "not sharing" to a culture of "open data sharing" - certainly heading in the right direction
+* releasing data can be liberating for both those using it, and those within government who are doing the releasing
+* where is the NYC GIS department going: OSM for routing (turn-by-turn), additional data releases, pilot GoeGig for versioning (for tracking diffs in map data), using MapRoullette to do additional challenges
+* [National Map Corps](http://nationalmap.gov/TheNationalMapCorps/) - a group of volunteers to curate structures and POIs, but can't be incorporated into OSM because of licensing issues (not sure if this is accurate, someone maybe heard better than me?)
+* GNIS editor: Instead of relying on a crowd to make changes, they are making things more structured in order to make changes. This is turning out to be relatively successful, and hopefully name data will be pushed into OSM soon
