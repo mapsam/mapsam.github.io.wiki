@@ -112,3 +112,10 @@ Challenges
 * Non-latin text is pretty difficult. Currently many labels are completely wrong and are generated poorly.  Going to use Mapnik3 + hstore to improve the text rendering to fix many of the bugs. There are 30+ issues that need a database reload
 
 Check out the state of the map workshop ["State of the Stylesheets"](http://stateofthemap.us/workshops/) on Monday!
+
+### OSM Buildings
+
+* Started in 2012 and has been around for three years.
+* Using OSM buildings as a leaflet plugin. [Check out the repo!](https://github.com/kekscom/osmbuildings)
+* Uses the Overpass API to get the data, does server caching, attribute filtering, compression, and turns it all into GeoJSON
+* In 2013 the project incorporated multipolygons, cylinders, elevated objects, wall shading, and shadows so it started looking a lot more realistic
