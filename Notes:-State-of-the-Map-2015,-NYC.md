@@ -97,7 +97,7 @@ Hearing some brief stories from those working in Government (federal, state, and
 
 ### Andy Allan, OSM Carto
 
-Andy addressed the workflow and changes to the OSM base map styles. Some big changes this year to the styles:
+Andy addressed the workflow and changes to the [OSM base map styles](https://github.com/gravitystorm/openstreetmap-carto). Some big changes this year to the styles:
 
 1. Advanced labels - labels are changing sizes depending on their type. They used to all be the exact same size.
 1. Color of buildings - old color used to dominate the map, especially in urban areas. Now roads are much more visible. This required a lot of examination of other colors used throughout the map to make sure everything was 
