@@ -94,3 +94,21 @@ Hearing some brief stories from those working in Government (federal, state, and
 **transit.land**, Drew Dara Abrams
 
 * Transit.land aggregates publicly avaialable transit data (spatial and temporal). The project finds that OSM handles geographic components well, but not temporal (bus schedules, calendars, time-tables, etc.).  
+
+### Andy Allan, OSM Carto
+
+Some big changes this year to the styles:
+
+1. Advanced labels - labels are changing sizes depending on their type. They used to all be the exact same size.
+1. Color of buildings - old color used to dominate the map, especially in urban areas. Now roads are much more visible. This required a lot of examination of other colors used throughout the map to make sure everything was 
+1. Icons - all converted from PNG images to vector SVGs. This is making them less blurry and preparing for changes in the future.
+
+Challenges
+
+* The map that we have has to major purposes. **1)** Landing page for newcomers is a high zoom level view of Europe. It's not necessarily the best landing page. **2)** It's a place to reflect changes, which are down to the smallest detail and can be very overwhelming if all shown in their entirety. Making a map that is both good at giving an overview and showing these minute changes is a conflict of priorities.
+* Some of the github discussions lead to feedback that turns into circles and circles of back-and-forth conversation. What are useful comments and what are just discussions? Is there a different place to hold comments rather than github?
+* Rendering of roads has been the same since starting the project. Same colors, hierarchy, etc. One of the maintainers is trying to redesign and reimplement the road presentation in default OSM maps style.
+* The map key (which is viewable when expanded) hasn't been updated since 2009. Thinking about using [Mapnik-Legendary](https://github.com/gravitystorm/mapnik-legendary)
+* Non-latin text is pretty difficult. Currently many labels are completely wrong and are generated poorly.  Going to use Mapnik3 + hstore to improve the text rendering to fix many of the bugs. There are 30+ issues that need a database reload
+
+Check out the state of the map workshop ["State of the Stylesheets"](http://stateofthemap.us/workshops/) on Monday!
