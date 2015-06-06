@@ -19,3 +19,22 @@ Discussing HOT's impact and how the OSM community needs to embrace a more instit
 * Speaking for and of OSM/HOT should be carefully thought through, considering the trust the community has built with the data
 * Dealing with the criticisms is challenging. We have not yet earned the full trust of the international community.
 * "Show our belief in the power of maps by building trust and reputation around our work."
+
+### Mikel Maron, OSM is more than excellent data. It's a transformation.
+
+Mikel spoke about how the OSM community is wide-spread, but intra government collaboration is difficult because of bureaucratic silos. He talked about how many partnership and groups are out there to spread the idea of OSM and how transformative the open mapping world can be for communities.
+
+* this talk is not about hard questions of use, domestic US use, or the professionalization of OSM
+* how does government change when exposed to OSM?
+* bureaucracy is real. It takes up time, which makes doing work in government hard.
+* Silos are real. It's hard to see people doing so many similar things in different agencies but there is no space to collaborate.
+* The use of OSM is relatively wide-spread within government institutions (USAID, Peace Corps, Missing Maps, NPS, USGS, DOT, Open Cities, etc.) and the people who work for these institutions are attendees of OSM events! OSM is *people* before *data*
+
+Here are some cool efforts/websites related to OSM outreach and education
+
+* check out this sweet imagery coordination site at hotosm.org [hirc.dev.hotosm.org/](http://hirc.dev.hotosm.org/)
+* Idea: the OSM community is excellent to engage with and there are many departments that can work with it to build new relationships: [mapgive.state.gov](http://mapgive.state.gov/)
+* here is a nice set of steps about how to get involved with mapping and become part of the OSM community from MapGive [mapgive.state.gov/learn-to-map/](http://mapgive.state.gov/learn-to-map/)
+* OSM Institutions: we map together, but why don't we work together? Getting OSM institutionalized 
+* A jekyll starter repo, but originally for talking about OSM stories [github.com/osmlab/basket](https://github.com/osmlab/basket)
+* A set of curriculum tools for teachers to start introducing OSM into the classroom - [TeachOSM](http://teachosm.org/en/)
