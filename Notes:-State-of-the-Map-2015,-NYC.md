@@ -29,6 +29,10 @@ Mikel spoke about how the OSM community is wide-spread, but intra government col
 * bureaucracy is real. It takes up time, which makes doing work in government hard.
 * Silos are real. It's hard to see people doing so many similar things in different agencies but there is no space to collaborate.
 * The use of OSM is relatively wide-spread within government institutions (USAID, Peace Corps, Missing Maps, NPS, USGS, DOT, Open Cities, etc.) and the people who work for these institutions are attendees of OSM events! OSM is *people* before *data*
+* "Go where you aren't supposed to be"
+* "Pretend it already works that way"
+* "love the process"
+* "There is a hunger for real stuff"
 
 Here are some cool efforts/websites related to OSM outreach and education
 
