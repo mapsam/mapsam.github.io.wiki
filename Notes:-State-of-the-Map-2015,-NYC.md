@@ -67,3 +67,30 @@ Hearing some brief stories from those working in Government (federal, state, and
 * Getting started? Check out the `INSTALL.md`, `CONFIGURE.md`, and `CONTRIBUTING.md` in the repository. Alternatively you can checkout `VAGRANT.
 * There are issues with the site! Take a look on the [issue thread](https://github.com/openstreetmap/openstreetmap-website/issues)
 
+### Peripheral Data in OSM
+
+**[openaddresses.io](http://openaddresses.io)**, Ian Dees
+
+* Ian Dees started Open Addresses because he met much resistance importing data into OSM. Needed a spot to keep track of progress while he collected data that didn't cause ripples in the fabric of the OSM data community.
+* doesn't connect to OSM right now. They are finding their niche where the community comes together under the open data roof. Commonality is to make "open data" a thing.
+* Open Addresses did come out of the desire to import into OSM, but currently not happening
+
+**Mapzen OSM Extracts**, Diana Shkolnikov
+
+* Monitor quality in OSM data. Extracting downloads that are up-to-date - isolate subsets of data, and let people evaluate the quality of the dataset to build a quality feedback loop. Extracting these datasets into helpful pieces makes OSM much more accessible. Check out the [metro extracts](https://mapzen.com/data/metro-extracts).
+* any updates that happen are picked up automatically
+
+**Mapillary**, Jan Erik Solem
+
+* Mapillary crowd sourcing streetview. Not from the mapping space initially, but rather interested in creating 3d data. 
+* currently not using OSM specifically, but they have incorporated into iD. They are not consuming the data yet, though.
+
+**Trailhead Labs**, Jereme Monteau
+
+* TrailheadLabs is building standard for trails and parks and recreation. Working with P&R agencies for a number of years publishing data and making it useful to park visitors. Open Trails really addressed a need for them to define a format that was agreed upon between all organizations. 
+* Open trails was designed as a standard to be interoperable with OSM in a variety of ways.
+* Hoping to turn people interested in the data into data editors
+
+**transit.land**, Drew Dara Abrams
+
+* Transit.land aggregates publicly avaialable transit data (spatial and temporal). The project finds that OSM handles geographic components well, but not temporal (bus schedules, calendars, time-tables, etc.).  
