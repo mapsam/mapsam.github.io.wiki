@@ -1,5 +1,7 @@
 # State of the Map 2015
 
+The following notes are not comprehensive. Check out [@hamhands's notes](https://github.com/hamhands/hamhanded.ly/wiki/2015-SOTMUS) as well!
+
 ### **Richard Fairhurst**, of cycle.travel
 
 * talked about how cycling data typically leads to some of the richest data in OSM.
@@ -52,3 +54,16 @@ Hearing some brief stories from those working in Government (federal, state, and
 * where is the NYC GIS department going: OSM for routing (turn-by-turn), additional data releases, pilot GoeGig for versioning (for tracking diffs in map data), using MapRoullette to do additional challenges
 * [National Map Corps](http://nationalmap.gov/TheNationalMapCorps/) - a group of volunteers to curate structures and POIs, but can't be incorporated into OSM because of licensing issues (not sure if this is accurate, someone maybe heard better than me?)
 * GNIS editor: Instead of relying on a crowd to make changes, they are making things more structured in order to make changes. This is turning out to be relatively successful, and hopefully name data will be pushed into OSM soon
+
+### Tom Hughes, Building OpenStreetMap.org
+
+* Built on a bunch of web/rails servers that pump that pass information between a database server and a tile server
+* schema: 
+* * `users` (tokens, access, etc.)
+* * `geodata` (nodes, changesets, ways, relations, etc.)
+* * `GPS Data`
+* * `Notes`
+* Main code is the "Rails Port" located at [github.com/openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website)
+* Getting started? Check out the `INSTALL.md`, `CONFIGURE.md`, and `CONTRIBUTING.md` in the repository. Alternatively you can checkout `VAGRANT.
+* There are issues with the site! Take a look on the [issue thread](https://github.com/openstreetmap/openstreetmap-website/issues)
+
