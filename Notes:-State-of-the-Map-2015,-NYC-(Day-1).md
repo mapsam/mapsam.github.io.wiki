@@ -119,3 +119,4 @@ Check out the state of the map workshop ["State of the Stylesheets"](http://stat
 * Using OSM buildings as a leaflet plugin. [Check out the repo!](https://github.com/kekscom/osmbuildings)
 * Uses the Overpass API to get the data, does server caching, attribute filtering, compression, and turns it all into GeoJSON
 * In 2013 the project incorporated multipolygons, cylinders, elevated objects, wall shading, and shadows so it started looking a lot more realistic
+* now working on a web GL version and providing free HD models
