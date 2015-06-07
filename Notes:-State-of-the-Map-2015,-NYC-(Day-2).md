@@ -52,4 +52,23 @@ How do we develop curriculum to prepare students to get jobs?
 
 * What is missing maps? Mapping the most vulnerable places in the world. Starting in areas where they already have projects through their partners (Red Cross, HOT
 * Core ethics: open, respectful, building local capacity. Want to prioritize people over data
-* 
+* hosting a bunch of mapathons (Map off!) between schools. It's a fun way of getting people involved
+* * so far they have hosted 46 mapathons in 11 countries
+* * ~ 3.7 million edits to OSM
+
+Case study: **Zimbabwe**
+
+* doing a long term integrated urban resilience program - started with baseline surveys to determine key areas where they can work.
+* involved some training with GIS professionals - included theory and practicing what volunteers would do on the field. Focused on community discussion to gain common ground on differences between individuals in the area. They were able to determine **what** to map, and what spatial information was important to the community
+* had to figure out how to work with temporary structures (even if they weren't that temporary), how to handle new tags
+* hand-drawn maps to see what people knew about their area, how they perceived it
+* "Mapmobile"! (think Batmobile)
+* community relationships == excellent (and important for successful outcomes)
+* many questions about how to tag things: pretty sure what secondary roads look like in the USA, but what about in Zim? They spent a day taking photos of what secondary roads were considered so they could show volunteers and get more accurate data
+* use JSOM because wifi is a huge issue in these countries
+
+**Tanzania**
+
+* have since done some similar projects in Tanzania now, but they incorporated a "recap" of what volunteers have learned, what they grasped, and what they needed help with
+* why was "building material" important? Found that those in permanent structures were getting healthier than those not in permanent materials so they were able to prioritize where to help
+* road mapping is incredibly important because of the different rain seasons
