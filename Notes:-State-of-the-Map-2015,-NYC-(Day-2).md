@@ -34,11 +34,11 @@
 How do we develop curriculum to prepare students to get jobs?
 
 * build on what the student already knows, but how do you do this with so many different backgrounds in the GIS world
-* * "I was afraid to get out of my GIS toolbox" and was intimidated to enter the programming world, but found that entering through her understanding of maps (changing a `lat`/`lng` pair in javascript) was helpful
+ * "I was afraid to get out of my GIS toolbox" and was intimidated to enter the programming world, but found that entering through her understanding of maps (changing a `lat`/`lng` pair in javascript) was helpful
 * Users of GIS as a pyramid:
-* *base: Basic user: comfortable with using a map and getting information from it
-* *middle: Traditional GIS students: can make maps, gather data, do analyses
-* *top: CyberGIS Experts: those with the programming knowledge to continue to build
+ * base: Basic user: comfortable with using a map and getting information from it
+ * middle: Traditional GIS students: can make maps, gather data, do analyses
+ *top: CyberGIS Experts: those with the programming knowledge to continue to build
 * But maybe instead of a pyramid, we are a merry-go-round. We are all helping and contributing to a larger entity
 
 **Goal: attract new (and more) mappers!**
@@ -53,8 +53,8 @@ How do we develop curriculum to prepare students to get jobs?
 * What is missing maps? Mapping the most vulnerable places in the world. Starting in areas where they already have projects through their partners (Red Cross, HOT
 * Core ethics: open, respectful, building local capacity. Want to prioritize people over data
 * hosting a bunch of mapathons (Map off!) between schools. It's a fun way of getting people involved
-* * so far they have hosted 46 mapathons in 11 countries
-* * ~ 3.7 million edits to OSM
+ * so far they have hosted 46 mapathons in 11 countries
+ * ~ 3.7 million edits to OSM
 
 Case study: **Zimbabwe**
 
