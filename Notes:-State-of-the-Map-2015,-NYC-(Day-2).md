@@ -96,7 +96,7 @@ They are working on three big opportunities
 **2. crowdsourced mapping by PC alumni**
 
 * Crowdsourced community mapping led by over 200,000 volunteers
-* Here is an OSM [dashboard of all peace corps volunteers](http://powerful-mesa-2776.herokuapp.com/)
+* Here is an OSM [dashboard of all peace corps volunteers](https://github.com/PeaceCorps/OSM-Dashboard)
 
 **3. crowdsourced mapping by America students**
 
