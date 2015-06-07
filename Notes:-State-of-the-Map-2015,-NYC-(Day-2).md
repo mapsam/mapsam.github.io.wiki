@@ -47,3 +47,9 @@ How do we develop curriculum to prepare students to get jobs?
 * if we don't recognize the entirety of the mapping world, the map becomes just a reflection of ourselves
 * how can we get more mappers? Engage students, listen to them, understand what makes them excited, and point them into the right resources for continued education
 * don't build a curriculum on strict, immovable examples and data - you need to be able to learn to structure a project on your own, find data on your own
+
+### Drishtie Patel, Missing Maps
+
+* What is missing maps? Mapping the most vulnerable places in the world. Starting in areas where they already have projects through their partners (Red Cross, HOT
+* Core ethics: open, respectful, building local capacity. Want to prioritize people over data
+* 
