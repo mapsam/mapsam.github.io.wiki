@@ -84,4 +84,36 @@ Lessons Learned from international community mapping
 
 ### Courtney Clark, OSM at Peace Corps
 
-* 
+* OSM aligns well with the gov support of the open initiative
+
+They are working on three big opportunities
+
+**1. local OSM capacity building**
+
+* OSM toolkits and community mapping training guide
+* OSM has transformed the peace corps experience: a volunteer learned about OSM, went to her host city in Botswanna, and crowdsourced the entire city data and added to OSM. Host community added local knowledge and volunteer & health clinic conducted geocoded survey after an indoor residual spraying campaign to reduce malaria. They created a map that shows which houses were sprayed to kill mosquitoes, and which were not. Because of OSM, making spatial decisions was possible.
+
+**2. crowdsourced mapping by PC alumni**
+
+* Crowdsourced community mapping led by over 200,000 volunteers
+
+**3. crowdsourced mapping by America students**
+
+* lots of relationships already between schools in the US and those in peace corps countries.
+* students are building cross-cultural and spatial reasoning skills by editing map data, which can help peace corps volunteers deliver data to their communities
+* will be taking program to a national level over the next few years
+
+Challenges
+
+* building capacity of volunteers and counterparts in a decentalized organization
+* mobilizing volunteers with little or no internet access
+* motivating key agency stakeholders
+* data quality
+
+Up and Coming
+
+* conitinued development and promotion of OSM toolkits
+* integrating open map kit from Red Cross
+* in-country OSM trainings
+* trainings of former volunteers in OSM for students
+* OSM certification and badging
