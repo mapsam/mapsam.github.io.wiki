@@ -84,6 +84,8 @@ Lessons Learned from international community mapping
 
 ### Courtney Clark, OSM at Peace Corps
 
+[@courtneymclark3](http://twitter.com/courtneymclark3)
+
 * OSM aligns well with the gov support of the open initiative
 
 They are working on three big opportunities
