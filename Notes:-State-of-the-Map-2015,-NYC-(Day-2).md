@@ -144,3 +144,25 @@ How is the UN using maps?
 * It being "free and open" can be scary, and doesn't necessarily build trust. How can we fix this? Build use-cases and highlight success stories - show how it is better quality data. 
 * The problem is more "anybody can edit it" - starting to tag edits by specific entities (i.e. DOT data source). A good response is "anybody can fix it!"
 * With proprietary data, whether or not if you accept the data as authoritative, you can source it to someone else, rather than a nebulous community
+
+### Olaf, OSM as a Platform
+
+**Work with Philippines**
+
+* OpenRoads, an OSM platform to manage data on the road network and road investment projects (World Bank & Philippines).
+ * Using: iD, to-fix, OSM oAuth, Data tools, custom editing API, custom dashboard, custom analytics
+ * This is using the OSM software, not necessarily the data itself. Sharing data models, though - just not in the same instance. 
+ * Use the iD editor and have custom presets to fit the needs of the government.
+ * hidden UI elements that aren't necessary for their needs
+ * One of the custom parts is a whole analytics dashboard, which allows them to view road conditions on a municipal level
+* Why using a separate infrastructure?
+ * data doesn't fit OSM
+ * user permissions / auth needs
+ * hosting restrictions
+ * it's going to require a cultural change to get them out of local management systems
+
+**Private OSMs**
+
+* Cool vision of OSM being this big core dataset acting as the hub in a hub-and-spoke model for open mapping. I.e. StateOSM, GovOSM, NPSOSM, OpenRoadsOSM
+ * one challenge would be syncing data back into OSM
+* OSM is people, data, and great software
