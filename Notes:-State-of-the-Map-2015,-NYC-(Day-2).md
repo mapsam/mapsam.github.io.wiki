@@ -72,3 +72,12 @@ Case study: **Zimbabwe**
 * have since done some similar projects in Tanzania now, but they incorporated a "recap" of what volunteers have learned, what they grasped, and what they needed help with
 * why was "building material" important? Found that those in permanent structures were getting healthier than those not in permanent materials so they were able to prioritize where to help
 * road mapping is incredibly important because of the different rain seasons
+
+Lessons Learned from international community mapping
+
+* community relationships are the most important
+* able to do mapillary
+* be flexible - things happen quickly and don't happen as expected
+* have fun - it can be challenging and stressful, education is important. It's about inspiring people to add quality data
+* respect tea time: take breaks and get into the culture
+* don't expect power or wifi (even from hotspots)
