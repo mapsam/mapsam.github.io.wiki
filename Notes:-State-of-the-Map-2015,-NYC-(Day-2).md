@@ -132,6 +132,6 @@ How is the UN using maps?
 * Using OSM for disaster preparedness in Indonesia, [you can watch the video about this project on youtube](https://www.youtube.com/watch?v=tf2003YwaZw)
 * Using OSM for proper routing in West Africa, [youtube](https://www.youtube.com/watch?v=2iP_0uzdRjI)
 * global initiative "[Humanitarian Data Exchange](https://data.hdx.rwlabs.org/)" that makes humanitarian data easy to find, analyze, and share
-* * using OSM as a database for their spatial information
-* * useful during emergency: was used as a dashboard to view statistics during Nepal earthquake
-* * over 200 datasets to download
+ * using OSM as a database for their spatial information
+ * useful during emergency: was used as a dashboard to view statistics during Nepal earthquake
+ * over 200 datasets to download
