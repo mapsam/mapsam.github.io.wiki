@@ -52,7 +52,7 @@ Hearing some brief stories from those working in Government (federal, state, and
 * The data pendulum is swinging from "not sharing" to a culture of "open data sharing" - certainly heading in the right direction
 * releasing data can be liberating for both those using it, and those within government who are doing the releasing
 * where is the NYC GIS department going: OSM for routing (turn-by-turn), additional data releases, pilot GoeGig for versioning (for tracking diffs in map data), using MapRoullette to do additional challenges
-* [National Map Corps](http://nationalmap.gov/TheNationalMapCorps/) - a group of volunteers to curate structures and POIs, but can't be incorporated into OSM because of licensing issues (not sure if this is accurate, someone maybe heard better than me?)
+* [National Map Corps](http://nationalmap.gov/TheNationalMapCorps/) - a group of volunteers to curate structures and POIs, but OSM's odbl forbids OSM data to be entered into NMC's database is under a public Domain license (not sure if this is accurate, someone maybe heard better than me?)
 * GNIS editor: Instead of relying on a crowd to make changes, they are making things more structured in order to make changes. This is turning out to be relatively successful, and hopefully name data will be pushed into OSM soon
 
 ### Tom Hughes, Building OpenStreetMap.org
