@@ -20,3 +20,30 @@
 * separate the core from meta data to make sure geocoders can fuzzy search
 * he doesn't buy the argument "it's hard to get mappers to care about relations" - there are no returns on creating data for geocoding. We shouldn't even try to get the community to start caring about this, and instead write bots to start editing our data!
 * geocoders have a tough time because they directly expose the underlying data
+
+### Britta Ricker, Education in a changing GIS landscape
+
+* How did she get into the mapping world? She didn't know about it as a younger kid/adult. When she was deciding what to do she sought out a skill - not a specific one, but a trade. She wanted to do international development, but found mapping through an academic mentor.
+* GIS is an exciting realm to be teaching in because the landscape is constantly changing. This means we will always need more people to help us map it.
+* The technology in the mapping world is constantly changing. Now more and more people have access to these technologies
+* The thing that remains constant: gathering an inventory of spatial information to reveal "unknowns" or patterns in the world and make decisions
+* Another constant: the challenge of teaching GIS.
+* We love OSM because of the invitation to participate in the process. Everyone has an opportunity to participate in the entire spectrum of spatial data.
+* OSM can be used as a tool to learn about the GIS process, but also to involve them in the creation of data in the world, which make them understand the tool.
+
+How do we develop curriculum to prepare students to get jobs?
+
+* build on what the student already knows, but how do you do this with so many different backgrounds in the GIS world
+* * "I was afraid to get out of my GIS toolbox" and was intimidated to enter the programming world, but found that entering through her understanding of maps (changing a `lat`/`lng` pair in javascript) was helpful
+* Users of GIS as a pyramid:
+* * base: Basic user: comfortable with using a map and getting information from it
+* * middle: Traditional GIS students: can make maps, gather data, do analyses
+* * top: CyberGIS Experts: those with the programming knowledge to continue to build
+* But maybe instead of a pyramid, we are a merry-go-round. We are all helping and contributing to a larger entity
+
+**Goal: attract new (and more) mappers!**
+
+* we need all of the different actors in the mapping world to make sure it keeps moving forward. But we aren't always sure that the others exist - *we need to remember!* - recognize that each person has a unique role in the mapping world
+* if we don't recognize the entirety of the mapping world, the map becomes just a reflection of ourselves
+* how can we get more mappers? Engage students, listen to them, understand what makes them excited, and point them into the right resources for continued education
+* don't build a curriculum on strict, immovable examples and data - you need to be able to learn to structure a project on your own, find data on your own
