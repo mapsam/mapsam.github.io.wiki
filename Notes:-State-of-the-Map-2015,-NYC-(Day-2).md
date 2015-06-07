@@ -134,3 +134,13 @@ How is the UN using maps?
  * using OSM as a database for their spatial information
  * useful during emergency: was used as a dashboard to view statistics during Nepal earthquake
  * over 200 datasets to download
+
+### BOF: OSM & Government
+
+* USAID using OSM data for crisis mapping and emergency response
+* being able to run OSM offline has given it a strong advantage
+* NYC community boards to potentially use OSM - looking for good examples of how it is used for local community governments
+* France: OSM data are used by police departments, statistical institutes. Local authorities are typically using OSM as basemaps and for some local data. If they don't have data on their open data portal, cities can take data from OSM and use it
+* It being "free and open" can be scary, and doesn't necessarily build trust. How can we fix this? Build use-cases and highlight success stories - show how it is better quality data. 
+* The problem is more "anybody can edit it" - starting to tag edits by specific entities (i.e. DOT data source). A good response is "anybody can fix it!"
+* With proprietary data, whether or not if you accept the data as authoritative, you can source it to someone else, rather than a nebulous community
