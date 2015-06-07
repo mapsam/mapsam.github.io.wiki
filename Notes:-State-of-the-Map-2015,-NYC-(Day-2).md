@@ -81,3 +81,7 @@ Lessons Learned from international community mapping
 * have fun - it can be challenging and stressful, education is important. It's about inspiring people to add quality data
 * respect tea time: take breaks and get into the culture
 * don't expect power or wifi (even from hotspots)
+
+### Courtney Clark, OSM at Peace Corps
+
+* 
