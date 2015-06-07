@@ -128,7 +128,6 @@ How is the UN using maps?
 * UN Peace Keepers using maps to properly navigate the countries
 * Administrators to make high-level decisions
 * To inform and advocate, sharing thematic information about countries
-
 * Using OSM for disaster preparedness in Indonesia, [you can watch the video about this project on youtube](https://www.youtube.com/watch?v=tf2003YwaZw)
 * Using OSM for proper routing in West Africa, [youtube](https://www.youtube.com/watch?v=2iP_0uzdRjI)
 * global initiative "[Humanitarian Data Exchange](https://data.hdx.rwlabs.org/)" that makes humanitarian data easy to find, analyze, and share
