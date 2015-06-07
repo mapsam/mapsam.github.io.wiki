@@ -145,7 +145,7 @@ How is the UN using maps?
 * The problem is more "anybody can edit it" - starting to tag edits by specific entities (i.e. DOT data source). A good response is "anybody can fix it!"
 * With proprietary data, whether or not if you accept the data as authoritative, you can source it to someone else, rather than a nebulous community
 
-### Olaf, OSM as a Platform
+### Olaf Veerman, OSM as a Platform
 
 **Work with Philippines**
 
