@@ -1,6 +1,6 @@
 ### State of the Geocoder
 
-**Harish Krishna**, Mapzen
+**Harish Krishna**, Mapzen (@harizh)[http://twitter.com/harizh]
 
 * nodes without names: many of them exist and they aren't terribly helpful. There isn't a real workaround, other than prompting the user at node creation time to "guess the park name"
 * there are 7,000,000 + non-unique nodes in the database (shared geography). The solution here is to dedup the data by consolodating tags into one node. This is expensive but pretty necessary. *Solution*: make sure there are warnings at node creation time if geometry is shared
@@ -8,7 +8,7 @@
 * address tags add structure to street names, they are important for address parsing - [these are the key counts](http://taginfo.openstreetmap.org/search?q=addr) for the `addr` tag - they should hypothetically all be matching but that's not realistic
 * `addr:interpolation` is critical for address geocoding, but very low coverage at present
 
-**Rahul Maddimsetty**, Foursquare
+**Rahul Maddimsetty**, Foursquare (@rahulpratapm)[http://twitter.com/rahulpratapm]
 
 * What will it take to make OSM more competitive with proprietary mapping data?
 * data quality/quantity comes with the developed world
