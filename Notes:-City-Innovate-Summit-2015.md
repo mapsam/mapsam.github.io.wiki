@@ -46,3 +46,15 @@
  * We have the capacity to do both, there is now more understanding that things are no longer either or
  * SF loves to polarize, which leaves us with very few options - we are either helpless or hopeless
  * What's most important is the ephemeral activity to foster a more permanent change
+
+## From Science Fiction to Reality: How Making (Just About Anything) Will Redefine the Future of Our Cities
+
+**Nick Pinkston, Plethora**
+
+* Plethora: making hardware as easy as software. Allows you to lease out factory functions and tools for making parts - compiled straight from CAD into the machine
+
+**Mickey McManus, MAYA**
+
+* Internet of things, digital manufacturing, and machine learning are slamming into each other
+ * IoT: media coming from an infinite number of sources - bodies, homes, cars. Living within the information.
+ * Digital manufacturing - reality computing
