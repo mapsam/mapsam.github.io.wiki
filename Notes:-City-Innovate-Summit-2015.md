@@ -81,6 +81,16 @@
 
 It seems like the overarching idea is that connecting people from inside and outside government is useful -- those conversations can lead to new insights, but just having people in the same room isn't enough. There needs to be intent. Add to that a willingness to work within the system, but at the very edge of it -- obey the law and such, but push the envelope of what that might mean, in order to force something like an RFP to be more flexible than it is inherently. 
 
+* Having the right government partners is super helpful -- for example, a lawyer speaking to another lawyer will carry more weight than an "innovation person" saying the same thing.
+
+* Risk and failure are fantastic in a startup world -- less so in government (ha!). So these risks have to be spun as less risky, better than standard processes for the government in the long run. "It feels really risky right now, and we might fail, but if we succeed, it'll be less expensive/faster/better/etc in the long run."
+
+**Strategies**
+* Show that something is cheaper, helps achieve a regulatory requirement, or is otherwise helpful when you want to try to scale something quickly. 
+* Joint procurement among cities -- for example, three cities each throw in $5K to jointly approach solving a problem. 
+* Built an excellent government sales team (if you're a startup) -- poach someone from an enterprise company, give them headcount, and let them do their thing.
+* Find a distribution partner -- someone who already has the conference and the contracts within your target government
+* Try to stay under the procurement threshold (which of course varies among cities and governments)
 
 
 
