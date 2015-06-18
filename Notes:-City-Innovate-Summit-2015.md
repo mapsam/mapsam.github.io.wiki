@@ -36,7 +36,13 @@
  * IKA Model for funding > allows developers to keep some of their impact fee money and channel into an immediate improvement project (public plazas) - constructed after the building construction from the building adjacent
  * example: Dogpatch Arts Plaza. Dead end street that bumps against the freeway - turning impact fees into a small plaza, adding murals, bleachers (for events), ready by late 2016
  * slow streets - one-way traffic for cars today, but eventually close it permanently
+* Difficulties getting these idea permanent in the city:
+ * Downtown enjoyed its sense of rustic, rural leisure, which has typically gone against the larger public spaces. The challenge is to show the community that you can have both.
 
 **Deborah Cullinan, Yerba Buena Center for the Arts**
 
 * Do not underestimate the need for **joy** in public space. It's a requirement for connecting communities through public space.
+* Question: with so many small projects, have we lost the capacity to do the big projects? 
+ * We have the capacity to do both, there is now more understanding that things are no longer either or
+ * SF loves to polarize, which leaves us with very few options - we are either helpless or hopeless
+ * What's most important is the ephemeral activity to foster a more permanent change
