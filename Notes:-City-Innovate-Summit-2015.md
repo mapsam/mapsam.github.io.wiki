@@ -58,3 +58,5 @@
 * Internet of things, digital manufacturing, and machine learning are slamming into each other
  * IoT: media coming from an infinite number of sources - bodies, homes, cars. Living within the information.
  * Digital manufacturing - reality computing
+  * Really interesting take on 3d printing and how it can hyperlocalize manufacturing by focusing on the shipment of materials rather than completed products. 
+ * Machine learning: computational power
