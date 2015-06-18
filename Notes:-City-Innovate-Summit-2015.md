@@ -60,3 +60,25 @@
  * Digital manufacturing - reality computing
   * Really interesting take on 3d printing and how it can hyperlocalize manufacturing by focusing on the shipment of materials rather than completed products. 
  * Machine learning: computational power
+
+##Lessons from civic innovation leaders: How to hack the system (and fix procurement)
+
+** Mark Belinsky, Birdi **
+** Story Bellows, Director, New Urban Mechanics, City of Philadelphia **
+** Ashley Meyers, Fellow at the SF Mayor's Office of Civic Innovation **
+
+* The road to procurement is paved with good intentions. And there's confusion between what's "legal," and what's "possible."
+
+* "When we know what we need, [procurement systems] work well...." but new systems and objects confound the system -- it doesn't know how to handle the unknown. - Story
+  * The way governments ask people to work with them (RFP) has a chilling effect on innovation and entrepreneurship.
+  * Philly is putting out RFPs that say something to the effect of 'we're looking for more innovative solutions to _x problem_ as a way to test potential solutions within the existing system
+
+* At the federal level, people are writing RFPs with an understanding of agile methodology -- follows the rules, but allows things to change agilely
+
+* "No idea is worthwhile if it doesn't seem insane at first. - Mark
+
+It seems like the overarching idea is that connecting people from inside and outside government is useful -- those conversations can lead to new insights, but just having people in the same room isn't enough. There needs to be intent. Add to that a willingness to work within the system, but at the very edge of it -- obey the law and such, but push the envelope of what that might mean, in order to force something like an RFP to be more flexible than it is inherently. 
+
+
+
+
