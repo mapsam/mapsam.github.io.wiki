@@ -64,7 +64,9 @@
 ##Lessons from civic innovation leaders: How to hack the system (and fix procurement)
 
 **Mark Belinsky, Birdi**
+
 **Story Bellows, Director, New Urban Mechanics, City of Philadelphia**
+
 **Ashley Meyers, Fellow at the SF Mayor's Office of Civic Innovation**
 
 * The road to procurement is paved with good intentions. And there's confusion between what's "legal," and what's "possible."
