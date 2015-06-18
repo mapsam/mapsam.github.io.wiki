@@ -37,4 +37,6 @@
  * example: Dogpatch Arts Plaza. Dead end street that bumps against the freeway - turning impact fees into a small plaza, adding murals, bleachers (for events), ready by late 2016
  * slow streets - one-way traffic for cars today, but eventually close it permanently
 
+**Deborah Cullinan, Yerba Buena Center for the Arts**
 
+* Do not underestimate the need for **joy** in public space. It's a requirement for connecting communities through public space.
